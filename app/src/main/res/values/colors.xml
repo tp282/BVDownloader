@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0D0D11</color>
+    <color name="card">#1A1A20</color>
+    <color name="card_stroke">#26262F</color>
+    <color name="divider">#26262F</color>
+    <color name="text_primary">#F5F5F7</color>
+    <color name="text_secondary">#9A9AA6</color>
+    <color name="text_tertiary">#6E6E7A</color>
+    <color name="pink">#FB7299</color>
+    <color name="pink_soft">#33FB7299</color>
+    <color name="input_bg">#121218</color>
+    <color name="green">#4CD964</color>
+</resources>

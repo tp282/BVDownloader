@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BV下载器</string>
+    <string name="share_label">BV下载器下载</string>
+    <string name="module_desc">哔哩哔哩视频下载模块：读取当前视频 BV 号，通过解析接口下载视频</string>
+</resources>
