@@ -6,6 +6,7 @@
 
 - 模块包名：`com.zz.bili`
 - 模块版本：`1.0.5`
+- **下载安装**：[GitHub Releases](https://github.com/tp282/BVDownloader/releases/latest) → 下载 `BV下载器-v1.0.5.apk`（也可直接打开仓库中的 `dist/BV下载器-v1.0.5.apk`）
 - 框架：**LSPosed Modern API 102**（`io.github.libxposed:api:102.0.0`，`compileOnly`）
 - 作用域：`tv.danmaku.bili`
 - 支持：Android 8.0+（API 26+），已按 B 站 2026 年版本（`VideoDetailsActivity` / `UnitedBizDetailsActivity` + `PlayerMoss`）适配
@@ -116,7 +117,7 @@ BVDownloader/
 ## 安装 & 使用
 
 1. 手机已 Root 并安装 **LSPosed**（需支持 Modern API 102；能跑现代 LSPosed 模块的环境即可）。
-2. 安装 `dist/BV下载器-v1.0.5.apk`。
+2. 从 Releases 下载并安装 `BV下载器-v1.0.5.apk`（或直接使用仓库 `dist/` 里的 APK）。
 3. 打开 LSPosed 管理器 → 模块 → 启用「BV下载器」→ 作用域勾选 **哔哩哔哩**（`tv.danmaku.bili`）。
 4. 强行停止 B 站（或重启手机）后重新打开。
 5. 进入任意视频详情页 → 右侧出现「下载」悬浮球 → 点击 → 系统浏览器打开 `http://ckapi.sevenbrothers.cn/bili/api?id=BV...` 并下载。
@@ -157,5 +158,5 @@ ANDROID_HOME=/path/to/sdk ./gradlew :app:assembleRelease
 ## 签名信息
 
 - Keystore：`keystore/bvdownloader.jks`（PKCS12，alias `bvdownloader`，store/key 密码 `bvdownloader`）
-- 证书 SHA-256：`ea08c7fa7ec62ce875c45eeb91619527776cb84bfaa26854bd428685572cef68`
+- 证书 SHA-256：`ae8d2e7e7ece4e60e428fb56f367e2cef150c9155f6ef8d21ebf9fd57d3bb017`
 - APK 使用 v2 签名方案（Android 8+ 均支持）
